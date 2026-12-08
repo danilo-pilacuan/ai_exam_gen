@@ -1,0 +1,195 @@
+{
+  "status": "completed",
+  "error_message": null,
+  "indexed_chunks_count": 102,
+  "approved_items": [
+    {
+      "topic": "Estudio de Mercado",
+      "subtopic": "Concepto y objetivo del estudio de mercado",
+      "bloom_level": "recordar",
+      "difficulty": "medio",
+      "question_type": "opcion_multiple",
+      "statement": "Según el material de estudio, ¿cuál es el propósito principal de realizar un estudio de mercado ANTES de la formulación de un proyecto?",
+      "options": [
+        {
+          "text": "Definir la marca y el logotipo del producto a ofrecer.",
+          "is_correct": false
+        },
+        {
+          "text": "Verificar la viabilidad económica del emprendimiento.",
+          "is_correct": true
+        },
+        {
+          "text": "Calcular los costos fijos totales y variables del proyecto.",
+          "is_correct": false
+        },
+        {
+          "text": "Establecer los canales de distribución y comercialización.",
+          "is_correct": false
+        }
+      ],
+      "expected_answer": "Verificar la viabilidad económica del emprendimiento.",
+      "solution_explanation": "El estudio de mercado se realiza antes de formular el proyecto para recolectar y analizar información sobre clientes, proveedores y competidores, con el fin de verificar si el emprendimiento es económicamente viable. Los otros aspectos mencionados son parte del marketing mix o del análisis financiero, pero no el propósito principal del estudio de mercado en esta etapa.",
+      "points": 1.0
+    },
+    {
+      "topic": "Estudio de Mercado",
+      "subtopic": "Concepto y objetivos del estudio de mercado",
+      "bloom_level": "recordar",
+      "difficulty": "facil",
+      "question_type": "opcion_multiple",
+      "statement": "Según el material de clase, ¿cuál es el propósito principal del estudio de mercado en la formulación de un plan de negocios?",
+      "options": [
+        {
+          "text": "Determinar los costos fijos y variables del proyecto.",
+          "is_correct": false
+        },
+        {
+          "text": "Recolectar y analizar información sobre clientes, proveedores y competidores para verificar la viabilidad económica del emprendimiento.",
+          "is_correct": true
+        },
+        {
+          "text": "Calcular el flujo de fondos y la rentabilidad del proyecto.",
+          "is_correct": false
+        },
+        {
+          "text": "Definir la marca y el logotipo del producto a vender.",
+          "is_correct": false
+        }
+      ],
+      "expected_answer": "Recolectar y analizar información sobre clientes, proveedores y competidores para verificar la viabilidad económica del emprendimiento.",
+      "solution_explanation": "El estudio de mercado se realiza antes de la formulación del proyecto con el fin de recolectar y analizar información sobre clientes, proveedores y competidores, verificando así la viabilidad económica del emprendimiento. Las demás opciones corresponden a etapas posteriores o aspectos específicos del plan de negocios.",
+      "points": 1.0
+    },
+    {
+      "topic": "Estudio de Mercado",
+      "subtopic": "Análisis de la Demanda",
+      "bloom_level": "comprender",
+      "difficulty": "medio",
+      "question_type": "opcion_multiple",
+      "statement": "En el estudio de mercado, una empresa que planea lanzar un nuevo producto decide utilizar estadísticas gubernamentales y publicaciones de asociaciones del sector para estimar la demanda potencial. Según la clasificación de fuentes de información, ¿qué tipo de fuente está utilizando la empresa?",
+      "options": [
+        {
+          "text": "Fuente primaria, porque los datos son recolectados directamente de los consumidores.",
+          "is_correct": false
+        },
+        {
+          "text": "Fuente secundaria, porque se basa en información ya existente y procesada por terceros.",
+          "is_correct": true
+        },
+        {
+          "text": "Fuente mixta, porque combina datos históricos con proyecciones propias de la empresa.",
+          "is_correct": false
+        },
+        {
+          "text": "Fuente terciaria, porque proviene de resúmenes de investigaciones previas.",
+          "is_correct": false
+        }
+      ],
+      "expected_answer": "Fuente secundaria, porque se basa en información ya existente y procesada por terceros.",
+      "solution_explanation": "En el estudio de mercado, las fuentes secundarias incluyen estadísticas gubernamentales, publicaciones de asociaciones y otras informaciones ya elaboradas. Al usarlas, la empresa no recolecta datos directamente de los consumidores (fuente primaria), sino que aprovecha datos existentes, lo que corresponde a una fuente secundaria.",
+      "points": 1.0
+    },
+    {
+      "topic": "Flujos Financieros",
+      "subtopic": "Estructura y análisis del flujo de caja en proyectos",
+      "bloom_level": "comprender",
+      "difficulty": "dificil",
+      "question_type": "opcion_multiple",
+      "statement": "En la evaluación de un proyecto de inversión, el flujo de caja proyectado se estructura en momentos que reflejan los egresos iniciales, los ingresos y egresos de operación, y el valor de desecho. Si un analista observa que, en un período determinado, los ingresos por ventas son iguales a la suma de costos fijos y variables, pero aún no se ha considerado el valor de desecho, ¿cuál es la interpretación correcta de esta situación?",
+      "options": [
+        {
+          "text": "El proyecto se encuentra en su punto de equilibrio operativo, pero aún no se ha considerado el impacto del valor de desecho en la rentabilidad total.",
+          "is_correct": true
+        },
+        {
+          "text": "El proyecto ha alcanzado su óptimo de operación, ya que los ingresos igualan a los costos totales, maximizando la diferencia entre ambos.",
+          "is_correct": false
+        },
+        {
+          "text": "El proyecto está operando en su límite de operación, lo que implica que debe detenerse de inmediato para evitar pérdidas futuras.",
+          "is_correct": false
+        },
+        {
+          "text": "El proyecto ha superado su punto de equilibrio, ya que el valor de desecho incrementará los ingresos futuros, asegurando rentabilidad.",
+          "is_correct": false
+        }
+      ],
+      "expected_answer": "El proyecto se encuentra en su punto de equilibrio operativo, pero aún no se ha considerado el impacto del valor de desecho en la rentabilidad total.",
+      "solution_explanation": "El punto de equilibrio se define como el nivel en que los ingresos totales igualan a los costos totales (fijos + variables). En este caso, la igualdad se cumple sin incluir el valor de desecho, que es un ingreso futuro al final del horizonte. Por tanto, se trata de un equilibrio operativo, no de un óptimo (donde la diferencia es máxima) ni de un límite (que implicaría cierre). El valor de desecho es un componente del flujo de caja que se evalúa en el momento final, no en el período corriente.",
+      "points": 1.0
+    },
+    {
+      "topic": "Flujos Financieros",
+      "subtopic": "Estructura del Flujo de Caja y Punto de Equilibrio",
+      "bloom_level": "aplicar",
+      "difficulty": "dificil",
+      "question_type": "desarrollo",
+      "statement": "Una empresa está evaluando un proyecto de expansión de su planta de producción. La inversión inicial asciende a $500.000 (Capital Fijo) y requiere además $120.000 de Capital de Trabajo. Los costos fijos anuales de operación son $80.000 (incluyen arriendo, seguros y amortizaciones), mientras que los costos variables unitarios son $15 (materiales, mano de obra directa, suministros y distribución). El precio de venta unitario del producto es $25. Se proyecta vender 20.000 unidades anuales durante los 5 años de vida útil del proyecto. Al final del año 5, se estima un valor de desecho o salvamento de los activos fijos de $50.000, y la recuperación del capital de trabajo es total. La tasa de impuesto a las utilidades es del 25%. Se pide: (a) Elaborar el flujo de caja proyectado anual (años 0 a 5) para el proyecto, identificando claramente cada uno de sus componentes (egresos iniciales, ingresos y egresos de operación, valor de desecho y recuperación del capital de trabajo). Considere que los costos fijos y variables son desembolsables, y que la depreciación anual (considerada como costo fijo no desembolsable) es de $10.000. (b) Determinar el punto de equilibrio anual en unidades y en pesos, y explicar si con la proyección de ventas indicada (20.000 unidades) el proyecto genera utilidad operacional. (c) Calcular el óptimo de operación si se sabe que la función de ingresos es I(q)=25q y la de costos totales es C(q)=80.000+15q+0,0001q^2. ¿Cuál es la cantidad que maximiza la utilidad? Justifique numéricamente.",
+      "options": [],
+      "expected_answer": "(a) Año 0: -620.000 (inversión fija + capital de trabajo). Años 1 a 5: Ingresos = 20.000*25 = 500.000; Costos variables = 20.000*15 = 300.000; Costos fijos desembolsables = 80.000 - 10.000 (depreciación) = 70.000; Utilidad antes de impuestos = 500.000 - 300.000 - 80.000 = 120.000; Impuesto (25%) = 30.000; Utilidad neta = 90.000; Flujo operacional = 90.000 + 10.000 (depreciación) = 100.000. Año 5: adicionalmente, valor de desecho = 50.000 (sin impuesto si se considera como recuperación de capital) y recuperación capital de trabajo = 120.000; Flujo total año 5 = 100.000 + 50.000 + 120.000 = 270.000. (b) Punto de equilibrio: costos fijos totales (incluyendo depreciación) = 80.000; margen de contribución unitario = 25-15=10; PE unidades = 80.000/10 = 8.000 unidades; PE pesos = 8.000*25 = 200.000. Con 20.000 unidades, la utilidad operacional = 20.000*(25-15) - 80.000 = 120.000 >0, por lo que sí genera utilidad. (c) Utilidad U(q)=25q - (80.000+15q+0,0001q^2) = 10q -80.000 -0,0001q^2. Derivando: U'(q)=10 -0,0002q=0 => q=50.000 unidades. La cantidad óptima es 50.000 unidades, que maximiza la utilidad (verificando segunda derivada negativa).",
+      "solution_explanation": "Se evalúa la capacidad de estructurar un flujo de caja completo, aplicar el punto de equilibrio y optimizar la operación mediante cálculo diferencial, integrando conceptos de costos fijos/variables y valor de desecho.",
+      "points": 1.0
+    },
+    {
+      "topic": "Análisis Económico-Financiero",
+      "subtopic": "Inversión inicial y capital de trabajo",
+      "bloom_level": "analizar",
+      "difficulty": "facil",
+      "question_type": "opcion_multiple",
+      "statement": "En el análisis económico-financiero de un proyecto, la inversión inicial se compone de dos grandes rubros: la inversión fija y el capital de trabajo. Con base en esta distinción, analice la siguiente lista de conceptos y seleccione la opción que clasifique correctamente los elementos como parte de la inversión fija o del capital de trabajo.",
+      "options": [
+        {
+          "text": "Inversión fija: terrenos, edificios, equipos instalados y patentes. Capital de trabajo: inventarios, caja y bancos, cuentas por cobrar y cuentas por pagar.",
+          "is_correct": true
+        },
+        {
+          "text": "Inversión fija: inventarios, caja y bancos, cuentas por cobrar. Capital de trabajo: terrenos, edificios, equipos instalados y patentes.",
+          "is_correct": false
+        },
+        {
+          "text": "Inversión fija: materiales, suministros, mano de obra y mantenimiento. Capital de trabajo: terrenos, edificios, equipos instalados y patentes.",
+          "is_correct": false
+        },
+        {
+          "text": "Inversión fija: cuentas por cobrar y cuentas por pagar. Capital de trabajo: terrenos, edificios, equipos instalados y patentes.",
+          "is_correct": false
+        }
+      ],
+      "expected_answer": "Inversión fija: terrenos, edificios, equipos instalados y patentes. Capital de trabajo: inventarios, caja y bancos, cuentas por cobrar y cuentas por pagar.",
+      "solution_explanation": "La inversión fija incluye los recursos necesarios para la ejecución y puesta en marcha del proyecto, como terrenos, edificios, equipos y patentes. El capital de trabajo comprende los recursos para la explotación del proyecto, como inventarios, caja y bancos, cuentas por cobrar y cuentas por pagar. Por lo tanto, la opción que clasifica correctamente estos elementos es la primera.",
+      "points": 1.0
+    },
+    {
+      "topic": "Fijación de Precios",
+      "subtopic": "Métodos para fijar precios",
+      "bloom_level": "analizar",
+      "difficulty": "facil",
+      "question_type": "desarrollo",
+      "statement": "Una empresa produce un bien con un costo unitario de $80. Al analizar el mercado, observa que sus competidores venden un producto similar a $120. La empresa quiere decidir si fijar su precio basándose en el método de costo (añadiendo un margen del 50%) o en el método de competencia (igualando el precio del mercado).\\n\\nAnalice ambas opciones y determine cuál de los dos métodos le generaría un mayor margen de ganancia por unidad, justificando su respuesta con los cálculos correspondientes.",
+      "options": [],
+      "expected_answer": "- Método basado en el costo: Precio = Costo unitario + (50% de $80) = $80 + $40 = $120. Margen = $40.\\n- Método basado en la competencia: Precio = $120. Margen = $120 - $80 = $40.\\n- Ambos métodos generan el mismo margen ($40). Sin embargo, se debe analizar si el precio de $120 es aceptable para el mercado y si cubre la demanda proyectada, lo que implicaría un análisis adicional del valor percibido por el consumidor.",
+      "solution_explanation": "Se comparan los márgenes resultantes de ambos métodos. El método de costo con markup del 50% da un precio de $120, igual al de la competencia, por lo que el margen es idéntico. El análisis requiere considerar factores externos como la demanda y la competencia para decidir cuál estrategia es más sostenible.",
+      "points": 1.0
+    }
+  ],
+  "rejection_log": [
+    {
+      "spec_id": "5b0e0a81",
+      "attempt_number": 1,
+      "reason": "validation_error",
+      "quality_score": 3.0,
+      "similarity_score": 0.0
+    }
+  ],
+  "total_llm_calls": 16,
+  "compilation_attempts": 1,
+  "compilation_log": [
+    {
+      "attempt_number": 1,
+      "success": true,
+      "error_excerpt": null
+    }
+  ],
+  "pdf_path": "/app/output/61f8d9bd-0fb3-4399-86ac-e4e2aedd64b1.pdf"
+}

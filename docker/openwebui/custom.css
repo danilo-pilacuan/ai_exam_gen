@@ -1,0 +1,39 @@
+/* ============================================================
+   OpenWebUI - Customization for the "Exam Generator"
+   This CSS is loaded automatically from
+   /app/backend/open_webui/static/custom.css
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   1. Attachments menu ("More" / "+"): hide options that should
+      not be available. Only the file ones are kept.
+   ------------------------------------------------------------ */
+
+/* Hide "Capture" (screenshot/camera) */
+button:has(svg path[d^="M2 19V9C2 7.89543"]) { display: none !important; }
+
+/* Hide "Attach web page" */
+button:has(svg path[d^="M12 21a9.004"]) { display: none !important; }
+
+/* Hide "Attach knowledge" */
+button:has(svg path[d^="M5 12V18C5 18 5 21 12 21C19 21 19 18 19 18V12"]) { display: none !important; }
+
+/* Hide "Reference chats" */
+button:has(svg path[d^="M12 6L12 12L18 12"]) { display: none !important; }
+
+/* ------------------------------------------------------------
+   2. Model selector: hide the button that shows the selected
+      model (there is only one agent: exam-agent).
+   ------------------------------------------------------------ */
+button[aria-label^="Selected model"],
+button:has([aria-label^="Selected model"]) { display: none !important; }
+
+/* Model selector in the chat input bar */
+[class*="model-selector"],
+[class*="model-select"] { display: none !important; }
+
+/* ------------------------------------------------------------
+   3. "Integrations" menu: hide the whole button.
+   ------------------------------------------------------------ */
+button[aria-label="Integrations"],
+button:has([aria-label="Integrations"]) { display: none !important; }

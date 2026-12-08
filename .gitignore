@@ -1,0 +1,179 @@
+# === OS ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# === Editor / IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# === Node.js ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+lerna-debug.log*
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.pyc/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# === Java / Gradle ===
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# === C# / .NET ===
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userprefs
+.vs/
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+TestResults/
+
+# === Go ===
+*.test
+*.out
+vendor/
+
+# === Rust ===
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# === Ruby ===
+.bundle/
+Gemfile.lock
+log/
+tmp/
+vendor/bundle/
+
+# === PHP ===
+/vendor/
+composer.lock
+.phpunit.result.cache
+
+# === Environment / Secrets ===
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+*.qa-creds.txt
+
+# === Logs ===
+*.log
+logs/
+**/logs/
+
+# === Misc ===
+*.tmp
+*.temp
+*.cache
+.cache/
+coverage/
+.nyc_output/
+.temp/
+.tmp/
+
+data/inputs/**
+data/agent_outputs/**
+!data/agent_outputs/.gitkeep
+
+# === LaTeX build artifacts ===
+*.aux
+*.bbl
+*.blg
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.out
+*.fls
+*.fdb_latexmk
+
+# Private study material: agent understanding dialogues and diagrams
+entendimiento/
+
+# Full-repo mode: MVP_v1 tracks ALL build material (thesis, reviews,
+# governance, campaign outputs). The clean ai_exam_gen publish strips the
+# process material via CLEAN_EXCLUDE in scripts/publish.py. Keeping these
+# exclusions here while the files were untracked left them only on disk
+# and caused two accidental data losses on 2026-12-08 (114 files, all
+# recovered from an agentic checkpoint).
+
+# Versioning helper files (publish machinery, never published anywhere)
+.gitignore.clean
+.gitignore.full

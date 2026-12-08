@@ -1,0 +1,27 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN pip install --no-cache-dir --upgrade pip
+
+# Copiar requirements e instalar dependencias.
+COPY requirements.txt /app/requirements.txt
+RUN pip install --no-cache-dir -r /app/requirements.txt
+
+# Copiar los paquetes del monorepo (core, agents-backend, exam-app).
+COPY projects/core/src/core /app/core
+COPY projects/agents-backend/src/agents_backend /app/agents_backend
+COPY projects/exam-app/src/exam_app /app/exam_app
+COPY projects/core/src/core/infrastructure/db/migrations /app/projects/core/src/core/infrastructure/db/migrations
+COPY scripts/ /app/scripts/
+COPY alembic.ini /app/alembic.ini
+# Entrypoint: applies Alembic migrations before starting uvicorn.
+# `sed -i 's/\r$//'` is critical: the repo may be cloned on Windows with
+# CRLF and busybox sh doesn't support a shebang with \r (fails
+# "no such file or directory" even though the file exists).
+COPY projects/exam-app/entrypoint.sh /app/entrypoint.sh
+RUN sed -i 's/\r$//' /app/entrypoint.sh && chmod +x /app/entrypoint.sh
+
+EXPOSE 8000
+
+ENTRYPOINT ["/app/entrypoint.sh"]

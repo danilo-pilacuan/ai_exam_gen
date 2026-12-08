@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mvp-exam-app"
+version = "0.1.0"
+description = "FastAPI — public API/BFF of the exam generator"
+requires-python = ">=3.11"
+dependencies = [
+    "mvp-core",
+    "mvp-agents-backend",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "python-multipart>=0.0.9",
+    "pyjwt>=2.8.0",
+    "pymupdf>=1.24.0",
+    "python-docx>=1.1.0",
+    "python-pptx>=1.0.0",
+    "openpyxl>=3.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv.sources]
+mvp-core = { path = "../core", editable = true }
+mvp-agents-backend = { path = "../agents-backend", editable = true }
